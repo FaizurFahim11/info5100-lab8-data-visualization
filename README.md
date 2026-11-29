@@ -2,8 +2,8 @@
 
 INFO 5100 – Lab 8
 
-Exploratory visualization of the **Iris** dataset from the
-[UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/53/iris):
+Exploratory visualization of the **Iris** dataset provided with the lab (`IrisDataset.zip`, originally from the
+[UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/53/iris)):
 150 flowers from 3 species (*setosa*, *versicolor*, *virginica*) with sepal and petal measurements in cm.
 
 ## Repository contents
@@ -11,7 +11,7 @@ Exploratory visualization of the **Iris** dataset from the
 | Path | Description |
 |------|-------------|
 | `Lab8_Iris_Visualization.ipynb` | Jupyter notebook: loading, checking and plotting the data |
-| `data/Iris.csv` | Dataset (150 rows, 5 columns) |
+| `data/Iris.csv` | Iris dataset provided with the lab (150 rows: Id, 4 measurements, Species) |
 | `charts/` | All charts exported as PNG images |
 | `requirements.txt` | Python packages used |
 
